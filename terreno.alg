@@ -1,12 +1,6 @@
-Algoritmo "terreno"
-
-
-Var
 
    largura, comprimento, metroQuadrado: real
    area, preco : real
-
-Inicio
 
   escreva("Digite o valor da largura: ")
   leia(largura)
@@ -28,4 +22,4 @@ Inicio
 
 
 
-Fimalgoritmo
+
